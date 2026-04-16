@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shoofy | Ofertas com Desconto</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f5f5f5;
+}
+
+header {
+  background: #0bbf6a;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.product {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.product img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #888;
+  font-size: 14px;
+}
+
+.price {
+  color: #0bbf6a;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.badge {
+  background: red;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  display: inline-block;
+  margin: 5px 0;
+}
+
+button {
+  background: #0bbf6a;
+  color: white;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #099a56;
+}
+
+.reviews {
+  text-align: left;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Shoofy</h1>
+  <p>Ofertas reais • Compra segura • Entrega garantida</p>
+</header>
+
+<div class="container">
+  <div class="products">
+
+    <!-- PRODUTO 1 -->
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1518441902117-fc8d0c4c2d95" alt="Fone Bluetooth">
+      <h3>Fone Bluetooth Pro X9</h3>
+      <span class="old-price">R$ 122,00</span><br>
+      <span class="price">R$ 110,00</span><br>
+      <span class="badge">10% OFF</span>
+      <button>Comprar com Desconto</button>
+      <div class="reviews">
+        ⭐⭐⭐⭐⭐<br>
+        Lucas R.: “Som excelente, chegou rápido.”<br>
+        Amanda T.: “Muito bom pelo preço.”
+      </div>
+    </div>
+
+    <!-- PRODUTO 2 -->
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30" alt="Smartwatch">
+      <h3>Smartwatch Fit Plus</h3>
+      <span class="old-price">R$ 220,00</span><br>
+      <span class="price">R$ 198,00</span><br>
+      <span class="badge">10% OFF</span>
+      <button>Comprar com Desconto</button>
+      <div class="reviews">
+        ⭐⭐⭐⭐⭐<br>
+        Renata M.: “Muito bonito e funcional.”<br>
+        Carlos H.: “Produto original.”
+      </div>
+    </div>
+
+    <!-- PRODUTO 3 -->
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3" alt="Carregador">
+      <h3>Carregador Turbo 3.0</h3>
+      <span class="old-price">R$ 77,00</span><br>
+      <span class="price">R$ 69,90</span><br>
+      <span class="badge">10% OFF</span>
+      <button>Comprar com Desconto</button>
+      <div class="reviews">
+        ⭐⭐⭐⭐⭐<br>
+        Paulo S.: “Carrega muito rápido.”
+      </div>
+    </div>
+
+    <!-- PRODUTO 4 -->
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab" alt="Camiseta">
+      <h3>Camiseta Premium</h3>
+      <span class="old-price">R$ 62,00</span><br>
+      <span class="price">R$ 55,00</span><br>
+      <span class="badge">10% OFF</span>
+      <button>Comprar com Desconto</button>
+      <div class="reviews">
+        ⭐⭐⭐⭐⭐<br>
+        Felipe L.: “Tecido ótimo.”
+      </div>
+    </div>
+
+    <!-- PRODUTO 5 -->
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff" alt="Tênis">
+      <h3>Tênis Casual Urbano</h3>
+      <span class="old-price">R$ 245,00</span><br>
+      <span class="price">R$ 220,00</span><br>
+      <span class="badge">10% OFF</span>
+      <button>Comprar com Desconto</button>
+      <div class="reviews">
+        ⭐⭐⭐⭐⭐<br>
+        Eduardo S.: “Muito confortável.”
+      </div>
+    </div>
+    <!-- PRODUTO 6 -->
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c" alt="Luminária">
+      <h3>Luminária LED Moderna</h3>
+      <span class="old-price">R$ 86,00</span><br>
+      <span class="price">R$ 77,00</span><br>
+      <span class="badge">10% OFF</span>
+      <button>Comprar com Desconto</button>
+      <div class="reviews">
+        ⭐⭐⭐⭐⭐<br>
+        Camila D.: “Deixou meu quarto lindo.”
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  🔒 Compra segura | 🚚 Entrega Shopee / Mercado Livre<br>
+  © 2026 Shoofy
+</footer>
+
+</body>
+</html>
